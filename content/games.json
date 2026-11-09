@@ -1,0 +1,102 @@
+{
+  "moorwatch": {
+    "name": "Moorwatch",
+    "origin": "https://moorwatch.sunimori.com",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "sourceProject": "GuardRogueGame",
+    "bundleId": "com.sunimori.moorwatch",
+    "productId": "com.sunimori.moorwatch.full",
+    "accent": "#d5bb7f",
+    "copy": {
+      "de": {
+        "name": "Moorwatch",
+        "genre": "Roguelike-Tower-Defense",
+        "summary": "Verteidige den letzten Glockenturm im Moor zwölf Nächte lang. Führe deine Soldaten mit zwei Bannern, errichte bei Tagesanbruch Verteidigungen und läute die Glocke, wenn du bereit bist.",
+        "purchase": "Spiele die Nächte 1–6 samt Boss der sechsten Nacht kostenlos, so oft du möchtest. Ein Kauf schaltet die Nächte 7–12 und den letzten Boss frei. Keine Werbung und keine käuflichen Stärkevorteile.",
+        "reset": "In den Einstellungen kannst du den Fortschritt zurücksetzen. Dabei werden Spielfortschritt, gespeicherter Durchlauf und Tutorialverlauf gelöscht. Einstellungen und Kaufstatus der Vollversion bleiben erhalten. Das Zurücksetzen storniert deinen Kauf nicht."
+      },
+      "en": {
+        "name": "Moorwatch",
+        "genre": "Roguelike tower defense",
+        "summary": "Hold the last bell keep through twelve nights. Rally your soldiers with two banners, build defenses at dawn and ring the bell when you are ready.",
+        "purchase": "Play nights 1–6, including the Stone Matron, free as often as you like. One purchase unlocks nights 7–12 and the Night King. No ads or paid power boosts.",
+        "reset": "In Settings → Reset progress, you can clear gameplay progress, the saved run and tutorial history. Settings and full-game purchase status are kept; resetting progress does not cancel your purchase."
+      },
+      "es": {
+        "name": "Moorwatch",
+        "genre": "Defensa de torres roguelike",
+        "summary": "Defiende el último campanario del páramo durante doce noches. Dirige a tus soldados con dos estandartes, prepara las defensas al amanecer y toca la campana cuando estés listo.",
+        "purchase": "Juega gratis las noches 1–6, incluido el jefe de la sexta noche, tantas veces como quieras. Una compra desbloquea las noches 7–12 y el jefe final. Sin anuncios ni mejoras de poder de pago.",
+        "reset": "En los ajustes puedes reiniciar el progreso para borrar los avances, la partida guardada y el historial del tutorial. Los ajustes y el estado de compra del juego completo se conservan. Reiniciar el progreso no cancela la compra."
+      },
+      "fr": {
+        "name": "Moorwatch",
+        "genre": "Tower defense roguelike",
+        "summary": "Défendez le dernier clocher de la lande pendant douze nuits. Dirigez vos soldats à l’aide de deux bannières, préparez vos défenses à l’aube et sonnez la cloche quand vous êtes prêt.",
+        "purchase": "Jouez gratuitement aux nuits 1 à 6, y compris au boss de la sixième nuit, autant de fois que vous le souhaitez. Un achat débloque les nuits 7 à 12 et le boss final. Sans publicité ni bonus de puissance payants.",
+        "reset": "Dans les réglages, la réinitialisation de la progression efface vos avancées, la partie sauvegardée et l’historique du tutoriel. Les réglages et l’état de l’achat du jeu complet sont conservés. Réinitialiser la progression n’annule pas votre achat."
+      },
+      "it": {
+        "name": "Moorwatch",
+        "genre": "Tower defense roguelike",
+        "summary": "Difendi l’ultimo campanile della brughiera per dodici notti. Guida i soldati con due stendardi, prepara le difese all’alba e suona la campana quando sei pronto.",
+        "purchase": "Gioca gratis alle notti 1–6, incluso il boss della sesta notte, tutte le volte che vuoi. Un acquisto sblocca le notti 7–12 e il boss finale. Niente pubblicità o potenziamenti a pagamento.",
+        "reset": "Nelle impostazioni puoi azzerare i progressi per cancellare avanzamento, partita salvata e cronologia del tutorial. Le impostazioni e lo stato d’acquisto del gioco completo vengono mantenuti. Azzerare i progressi non annulla l’acquisto."
+      },
+      "ja": {
+        "name": "Moorwatch",
+        "genre": "ローグライク・タワーディフェンス",
+        "summary": "荒原に残された最後の鐘楼を十二夜にわたって守ろう。二本の旗で兵士を指揮し、夜明けに守りを固め、準備ができたら鐘を鳴らそう。",
+        "purchase": "第六夜のボスを含む第一〜六夜は、何度でも無料。一度の購入で第七〜十二夜と最後のボスが解放されます。広告や能力強化の販売はありません。",
+        "reset": "設定から進行状況のリセットを選ぶと、ゲームの進行状況、保存されたプレイ記録、チュートリアルの履歴が消去されます。設定と完全版の購入状況は保持されます。進行状況をリセットしても購入は取り消されません。"
+      },
+      "ko": {
+        "name": "Moorwatch",
+        "genre": "로그라이크 타워 디펜스",
+        "summary": "황야에 남은 마지막 종탑을 열두 밤 동안 지켜 내세요. 두 개의 깃발로 병사들을 지휘하고, 새벽에 방어를 준비한 뒤 준비가 되면 종을 울리세요.",
+        "purchase": "여섯째 밤의 우두머리를 포함한 첫 여섯 밤은 몇 번이든 무료로 즐길 수 있습니다. 한 번 구매하면 일곱째부터 열두째 밤과 최종 우두머리가 열립니다. 광고나 능력치 판매는 없습니다.",
+        "reset": "설정에서 진행 상황 초기화를 선택하면 게임 진행, 저장된 회차, 튜토리얼 기록이 지워집니다. 설정과 정식 버전 구매 상태는 유지됩니다. 진행 상황을 초기화해도 구매가 취소되지는 않습니다."
+      },
+      "pt-BR": {
+        "name": "Moorwatch",
+        "genre": "Defesa de torres roguelike",
+        "summary": "Defenda a última torre do sino no charnecal por doze noites. Comande seus soldados com dois estandartes, prepare as defesas ao amanhecer e toque o sino quando estiver pronto.",
+        "purchase": "Jogue as noites 1–6, incluindo o chefe da sexta noite, de graça quantas vezes quiser. Uma compra libera as noites 7–12 e o chefe final. Sem anúncios ou bônus de poder pagos.",
+        "reset": "Nas configurações, você pode redefinir o progresso para apagar o avanço no jogo, a partida salva e o histórico do tutorial. As configurações e o estado da compra do jogo completo são mantidos. Redefinir o progresso não cancela a compra."
+      },
+      "ru": {
+        "name": "Moorwatch",
+        "genre": "Рогалик в жанре защиты башни",
+        "summary": "Защитите последнюю колокольню в пустоши на протяжении двенадцати ночей. Командуйте солдатами с помощью двух знамён, стройте укрепления на рассвете и звоните в колокол, когда будете готовы.",
+        "purchase": "Играйте ночи 1–6, включая босса шестой ночи, бесплатно сколько угодно раз. Одна покупка открывает ночи 7–12 и финального босса. Без рекламы и платного усиления.",
+        "reset": "В настройках можно сбросить прогресс: будут удалены игровой прогресс, сохранённый забег и история обучения. Настройки и состояние покупки полной версии сохраняются. Сброс прогресса не отменяет покупку."
+      },
+      "zh-Hans": {
+        "name": "守夜",
+        "genre": "肉鸽塔防",
+        "summary": "守住荒原上最后一座钟楼，熬过十二夜。用两面令旗调动士兵，在黎明招兵筑防，准备好后敲响夜钟。",
+        "purchase": "前六夜连同首领石肤母巨怪免费畅玩，想打几局都可以。一次购买解锁第七至十二夜与长夜之王。没有广告，不卖数值。",
+        "reset": "在“设置 → 重置进度”中，可以清除游戏进度、保存的一局和引导记录；设置与完整版购买状态会保留。重置进度不会取消购买。"
+      },
+      "zh-Hant": {
+        "name": "守夜",
+        "genre": "肉鴿塔防",
+        "summary": "守住荒原上最後一座鐘樓，熬過十二夜。用兩面令旗調動士兵，在黎明招兵築防，準備好後敲響夜鐘。",
+        "purchase": "前六夜連同首領石膚母巨怪免費暢玩，想打幾局都可以。一次購買解鎖第七至十二夜與長夜之王。沒有廣告，不販售數值加成。",
+        "reset": "在「設定 → 重置進度」中，可以清除遊戲進度、儲存的一局和引導記錄；設定與完整版購買狀態會保留。重置進度不會取消購買。"
+      }
+    }
+  }
+}

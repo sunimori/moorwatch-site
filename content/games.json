@@ -24,79 +24,472 @@
         "name": "Moorwatch",
         "genre": "Roguelike-Tower-Defense",
         "summary": "Verteidige den letzten Glockenturm im Moor zwölf Nächte lang. Führe deine Soldaten mit zwei Bannern, errichte bei Tagesanbruch Verteidigungen und läute die Glocke, wenn du bereit bist.",
-        "purchase": "Spiele die Nächte 1–6 samt Boss der sechsten Nacht kostenlos, so oft du möchtest. Ein Kauf schaltet die Nächte 7–12 und den letzten Boss frei. Keine Werbung und keine käuflichen Stärkevorteile.",
-        "reset": "In den Einstellungen kannst du den Fortschritt zurücksetzen. Dabei werden Spielfortschritt, gespeicherter Durchlauf und Tutorialverlauf gelöscht. Einstellungen und Kaufstatus der Vollversion bleiben erhalten. Das Zurücksetzen storniert deinen Kauf nicht."
+        "purchase": "Die Nächte 1–6 samt Steinmatrone spielst du kostenlos, so oft du möchtest. Ein Kauf, die Vollversion, schaltet die Nächte 7–12 und den Nachtkönig frei und lässt sich wiederherstellen. Keine Werbung, keine Abos, und nichts, was einen Wert verändert, ist käuflich.",
+        "reset": "In den Einstellungen kannst du den Fortschritt zurücksetzen. Dabei werden Spielfortschritt, gespeicherter Durchlauf und Tutorialverlauf gelöscht. Einstellungen und Kaufstatus der Vollversion bleiben erhalten. Das Zurücksetzen storniert deinen Kauf nicht.",
+        "tagline": "Bauen, führen, Turm halten",
+        "intro": "Halte den Glockenturm im kalten Moor zwölf Nächte lang. Sieh, durch welche Bresche die Nacht kommt, baue rund um den Turm und zieh zwei Banner ihr entgegen.",
+        "features": [
+          {
+            "title": "Planen im Morgengrauen",
+            "text": "Die Vorhersage zeigt, wie viele Feinde durch jede der fünf Breschen kommen; ein langer Druck auf ein Tor zeigt genau, wer. Baue Feuertöpfe, Palisaden, einen Wachturm und mehr auf den Steinplatten."
+          },
+          {
+            "title": "Zwei Banner, ein Finger",
+            "text": "Schildwachen, Pikeniere und Reiter folgen der roten Vorhut, Bogenschützen, Werfer und Heiler der blaugrünen Nachhut. Zieh ein Banner mitten im Kampf, um eine Welle abzufangen oder einem Boss auszuweichen."
+          },
+          {
+            "title": "Zwölf Nächte, zwei Bosse",
+            "text": "Die Steinmatrone kommt in der sechsten Nacht. In der Vollversion: Krähen, Totengräber, Knochentotems, Nebel, ein Blutmond und der Nachtkönig in der zwölften Nacht."
+          },
+          {
+            "title": "Dein eigener Lauf",
+            "text": "Wähle nach einer Nacht eine Karte, die den Lauf verändert, oder handle mit einem Händler. Fünf Startaufstellungen und 106 Karten; jeder Lauf schaltet weitere frei."
+          }
+        ],
+        "facts": [
+          "12 Nächte · 2 Bosse",
+          "15 Soldatenarten",
+          "106 Karten · 5 Startaufstellungen",
+          "Offline spielbar"
+        ],
+        "shotCaptions": [
+          "Nacht 5: Die Armee hält über dem Turm",
+          "Im Morgengrauen einen Feuertopf bauen",
+          "Langer Druck aufs Tor zeigt, wer kommt",
+          "Fertigkeit zielen, der Kampf verlangsamt",
+          "Nacht 6: Die Steinmatrone greift an"
+        ]
       },
       "en": {
         "name": "Moorwatch",
         "genre": "Roguelike tower defense",
         "summary": "Hold the last bell keep through twelve nights. Rally your soldiers with two banners, build defenses at dawn and ring the bell when you are ready.",
-        "purchase": "Play nights 1–6, including the Stone Matron, free as often as you like. One purchase unlocks nights 7–12 and the Night King. No ads or paid power boosts.",
-        "reset": "In Settings → Reset progress, you can clear gameplay progress, the saved run and tutorial history. Settings and full-game purchase status are kept; resetting progress does not cancel your purchase."
+        "purchase": "Nights 1–6, the Stone Matron included, are free to play as often as you like. One purchase, the full game, unlocks nights 7–12 and the Night King, and can be restored. No ads, no subscriptions, and nothing that changes a number is sold.",
+        "reset": "In Settings → Reset progress, you can clear gameplay progress, the saved run and tutorial history. Settings and full-game purchase status are kept; resetting progress does not cancel your purchase.",
+        "tagline": "Build, rally, hold the keep",
+        "intro": "Hold the bell keep on a cold moor for twelve nights. Read which breach the night will come through, build on the slabs round the keep, then drag two banners to meet it.",
+        "features": [
+          {
+            "title": "Plan at dawn",
+            "text": "The forecast marks how many foes come through each of the five breaches; a long press on a gate shows exactly who. Build fire pots, palisades, a watchtower and more on the slabs round the keep."
+          },
+          {
+            "title": "Two banners, one finger",
+            "text": "Shieldguards, pikemen and riders follow the red vanguard; archers, throwers and healers follow the teal rearguard. Drag either mid-fight to meet a wave or pull out of a boss's red ring."
+          },
+          {
+            "title": "Twelve nights, two bosses",
+            "text": "The Stone Matron comes on the sixth night. In the full game: crows, gravediggers, bone totems, fog, a blood moon and the Night King on the twelfth."
+          },
+          {
+            "title": "A run of your own",
+            "text": "After a night, choose a card that changes the run or trade at a passing merchant. Five starting kits and 106 cards; every run, won or lost, unlocks more."
+          }
+        ],
+        "facts": [
+          "12 nights · 2 bosses",
+          "15 kinds of soldier",
+          "106 cards · 5 starting kits",
+          "Plays offline"
+        ],
+        "shotCaptions": [
+          "Night 5: the army holds above the keep",
+          "Place a fire pot on a slab at dawn",
+          "Long-press a gate to see who is coming",
+          "Aim a skill while the battle slows",
+          "Night 6: the Stone Matron arrives"
+        ]
       },
       "es": {
         "name": "Moorwatch",
         "genre": "Defensa de torres roguelike",
         "summary": "Defiende el último campanario del páramo durante doce noches. Dirige a tus soldados con dos estandartes, prepara las defensas al amanecer y toca la campana cuando estés listo.",
-        "purchase": "Juega gratis las noches 1–6, incluido el jefe de la sexta noche, tantas veces como quieras. Una compra desbloquea las noches 7–12 y el jefe final. Sin anuncios ni mejoras de poder de pago.",
-        "reset": "En los ajustes puedes reiniciar el progreso para borrar los avances, la partida guardada y el historial del tutorial. Los ajustes y el estado de compra del juego completo se conservan. Reiniciar el progreso no cancela la compra."
+        "purchase": "Las noches 1–6, con la Matriarca de piedra, se juegan gratis tantas veces como quieras. Una compra, el juego completo, desbloquea las noches 7–12 y el Rey Nocturno, y se puede restaurar. Sin anuncios ni suscripciones; no se vende nada que cambie una cifra.",
+        "reset": "En los ajustes puedes reiniciar el progreso para borrar los avances, la partida guardada y el historial del tutorial. Los ajustes y el estado de compra del juego completo se conservan. Reiniciar el progreso no cancela la compra.",
+        "tagline": "Construye, reúne y resiste",
+        "intro": "Defiende el campanario de un páramo helado durante doce noches. Mira por qué brecha llegará la noche, construye junto al campanario y arrastra dos estandartes para frenarla.",
+        "features": [
+          {
+            "title": "Planifica al alba",
+            "text": "El pronóstico indica cuántos enemigos entrarán por cada una de las cinco brechas; mantén pulsada una puerta para ver quiénes. Construye torres ígneas, empalizadas, una atalaya y más en las losas."
+          },
+          {
+            "title": "Dos estandartes, un dedo",
+            "text": "Escuderos, piqueros y jinetes siguen la vanguardia roja; arqueros, lanzadores y sanadores, la retaguardia turquesa. Arrastra cualquiera en plena lucha para frenar una oleada o esquivar a un jefe."
+          },
+          {
+            "title": "Doce noches, dos jefes",
+            "text": "La Matriarca de piedra llega la sexta noche. En el juego completo: cuervos, sepultureros, tótems óseos, niebla, una luna de sangre y el Rey Nocturno en la duodécima."
+          },
+          {
+            "title": "Una partida a tu manera",
+            "text": "Tras cada noche, elige una carta que cambie la partida o comercia con un mercader. Cinco configuraciones iniciales y 106 cartas; cada partida desbloquea más."
+          }
+        ],
+        "facts": [
+          "12 noches · 2 jefes",
+          "15 tipos de soldado",
+          "106 cartas · 5 configuraciones",
+          "Se juega sin conexión"
+        ],
+        "shotCaptions": [
+          "Noche 5: el ejército resiste",
+          "Construye una torre ígnea al alba",
+          "Pulsa una puerta para ver quién viene",
+          "Apunta una habilidad a cámara lenta",
+          "Noche 6: llega la Matriarca de piedra"
+        ]
       },
       "fr": {
         "name": "Moorwatch",
         "genre": "Tower defense roguelike",
         "summary": "Défendez le dernier clocher de la lande pendant douze nuits. Dirigez vos soldats à l’aide de deux bannières, préparez vos défenses à l’aube et sonnez la cloche quand vous êtes prêt.",
-        "purchase": "Jouez gratuitement aux nuits 1 à 6, y compris au boss de la sixième nuit, autant de fois que vous le souhaitez. Un achat débloque les nuits 7 à 12 et le boss final. Sans publicité ni bonus de puissance payants.",
-        "reset": "Dans les réglages, la réinitialisation de la progression efface vos avancées, la partie sauvegardée et l’historique du tutoriel. Les réglages et l’état de l’achat du jeu complet sont conservés. Réinitialiser la progression n’annule pas votre achat."
+        "purchase": "Les nuits 1 à 6, Matrone de pierre comprise, sont gratuites, autant de fois que vous le souhaitez. Un achat, la version complète, débloque les nuits 7 à 12 et le Roi de la nuit, et peut être restauré. Ni publicité ni abonnement ; rien de ce qui change un chiffre n’est vendu.",
+        "reset": "Dans les réglages, la réinitialisation de la progression efface vos avancées, la partie sauvegardée et l’historique du tutoriel. Les réglages et l’état de l’achat du jeu complet sont conservés. Réinitialiser la progression n’annule pas votre achat.",
+        "tagline": "Bâtissez, ralliez, tenez bon",
+        "intro": "Défendez le beffroi d’une lande glacée pendant douze nuits. Repérez la brèche par où viendra la nuit, bâtissez autour du beffroi et déplacez deux bannières pour l’arrêter.",
+        "features": [
+          {
+            "title": "Préparez-vous à l’aube",
+            "text": "La prévision indique combien d’ennemis passent par chacune des cinq brèches ; un appui long sur une porte montre qui. Bâtissez pots de feu, palissades, tour de guet et plus sur les dalles."
+          },
+          {
+            "title": "Deux bannières, un doigt",
+            "text": "Gardes-boucliers, piquiers et cavaliers suivent l’avant-garde rouge ; archers, lanceurs et soigneurs, l’arrière-garde turquoise. Faites glisser une bannière en plein combat pour arrêter une vague ou fuir un boss."
+          },
+          {
+            "title": "Douze nuits, deux boss",
+            "text": "La Matrone de pierre arrive la sixième nuit. Dans la version complète : corneilles, fossoyeurs, totems d’os, brouillard, lune de sang et le Roi de la nuit la douzième nuit."
+          },
+          {
+            "title": "Une partie bien à vous",
+            "text": "Après une nuit, choisissez une carte qui change la partie ou commercez avec un marchand. Cinq compositions de départ et 106 cartes ; chaque partie en débloque davantage."
+          }
+        ],
+        "facts": [
+          "12 nuits · 2 boss",
+          "15 types de soldats",
+          "106 cartes · 5 compositions",
+          "Jouable hors ligne"
+        ],
+        "shotCaptions": [
+          "Nuit 5 : l’armée tient devant le beffroi",
+          "Placez un pot de feu à l’aube",
+          "Appui long sur une porte : qui arrive",
+          "Visez une compétence au ralenti",
+          "Nuit 6 : la Matrone de pierre arrive"
+        ]
       },
       "it": {
         "name": "Moorwatch",
         "genre": "Tower defense roguelike",
         "summary": "Difendi l’ultimo campanile della brughiera per dodici notti. Guida i soldati con due stendardi, prepara le difese all’alba e suona la campana quando sei pronto.",
-        "purchase": "Gioca gratis alle notti 1–6, incluso il boss della sesta notte, tutte le volte che vuoi. Un acquisto sblocca le notti 7–12 e il boss finale. Niente pubblicità o potenziamenti a pagamento.",
-        "reset": "Nelle impostazioni puoi azzerare i progressi per cancellare avanzamento, partita salvata e cronologia del tutorial. Le impostazioni e lo stato d’acquisto del gioco completo vengono mantenuti. Azzerare i progressi non annulla l’acquisto."
+        "purchase": "Le notti 1–6, Matriarca di pietra compresa, sono gratis quante volte vuoi. Un acquisto, la versione completa, sblocca le notti 7–12 e il Re della Notte, e si può ripristinare. Niente pubblicità né abbonamenti; non si vende nulla che cambi un numero.",
+        "reset": "Nelle impostazioni puoi azzerare i progressi per cancellare avanzamento, partita salvata e cronologia del tutorial. Le impostazioni e lo stato d’acquisto del gioco completo vengono mantenuti. Azzerare i progressi non annulla l’acquisto.",
+        "tagline": "Costruisci, raduna, resisti",
+        "intro": "Difendi la torre campanaria di una brughiera gelida per dodici notti. Scopri da quale breccia arriverà la notte, costruisci attorno alla torre e trascina due stendardi per fermarla.",
+        "features": [
+          {
+            "title": "Pianifica all’alba",
+            "text": "La previsione mostra quanti nemici arrivano da ognuna delle cinque brecce; una pressione prolungata su una porta mostra chi. Costruisci torri incendiarie, palizzate, una torre di guardia e altro sulle lastre."
+          },
+          {
+            "title": "Due stendardi, un dito",
+            "text": "Scudieri, picchieri e cavalieri seguono l’avanguardia rossa; arcieri, lanciatori e guaritori la retroguardia turchese. Trascina uno stendardo in piena battaglia per fermare un’ondata o sfuggire a un boss."
+          },
+          {
+            "title": "Dodici notti, due boss",
+            "text": "La Matriarca di pietra arriva la sesta notte. Nella versione completa: cornacchie, becchini, totem d’ossa, nebbia, una luna di sangue e il Re della Notte nella dodicesima."
+          },
+          {
+            "title": "Una partita tutta tua",
+            "text": "Dopo una notte, scegli una carta che cambia la partita o commercia con un mercante. Cinque schieramenti iniziali e 106 carte; ogni partita ne sblocca altre."
+          }
+        ],
+        "facts": [
+          "12 notti · 2 boss",
+          "15 tipi di soldato",
+          "106 carte · 5 schieramenti",
+          "Si gioca offline"
+        ],
+        "shotCaptions": [
+          "Notte 5: l’esercito resiste",
+          "All’alba costruisci una torre incendiaria",
+          "Tieni premuta una porta: chi arriva",
+          "Mira un’abilità al rallentatore",
+          "Notte 6: arriva la Matriarca di pietra"
+        ]
       },
       "ja": {
         "name": "Moorwatch",
         "genre": "ローグライク・タワーディフェンス",
         "summary": "荒原に残された最後の鐘楼を十二夜にわたって守ろう。二本の旗で兵士を指揮し、夜明けに守りを固め、準備ができたら鐘を鳴らそう。",
-        "purchase": "第六夜のボスを含む第一〜六夜は、何度でも無料。一度の購入で第七〜十二夜と最後のボスが解放されます。広告や能力強化の販売はありません。",
-        "reset": "設定から進行状況のリセットを選ぶと、ゲームの進行状況、保存されたプレイ記録、チュートリアルの履歴が消去されます。設定と完全版の購入状況は保持されます。進行状況をリセットしても購入は取り消されません。"
+        "purchase": "第一〜六夜は石肌の巨母も含めて何度でも無料。一度の購入（完全版）で第七〜十二夜と長夜の王が解放され、復元もできます。広告もサブスクリプションもなく、数値を変えるものは一切販売しません。",
+        "reset": "設定から進行状況のリセットを選ぶと、ゲームの進行状況、保存されたプレイ記録、チュートリアルの履歴が消去されます。設定と完全版の購入状況は保持されます。進行状況をリセットしても購入は取り消されません。",
+        "tagline": "築き、旗を振り、鐘楼を守れ",
+        "intro": "凍える荒野の鐘楼を、十二夜のあいだ守り抜こう。今夜の敵がどの裂け目から来るかを読み、鐘楼のまわりに築き、二本の指揮旗で迎え撃とう。",
+        "features": [
+          {
+            "title": "夜明けに備える",
+            "text": "予報は五つの裂け目ごとに来る敵の数を示し、門を長押しすれば正体までわかる。鐘楼を囲む石板に火炎壺塔、木柵、物見塔などを建てよう。"
+          },
+          {
+            "title": "二本の旗、指一本",
+            "text": "盾衛兵・槍兵・軽騎兵は赤い前陣の旗に、弓使い・投擲兵・治療兵は青緑の後陣の旗に従う。戦闘中でも旗をドラッグして敵の波を迎え撃ち、ボスの赤い輪から逃がそう。"
+          },
+          {
+            "title": "十二夜、二体のボス",
+            "text": "第六夜には石肌の巨母が現れる。完全版では、カラス、墓掘り、骨の標、霧、血月、そして第十二夜の長夜の王が待つ。"
+          },
+          {
+            "title": "自分だけのゲーム",
+            "text": "夜を越えるたび、ゲームを変えるカードを選ぶか、商人と取引しよう。初期編成は五種、カードは106枚。勝っても負けても、遊ぶほど解放されていく。"
+          }
+        ],
+        "facts": [
+          "十二夜・ボス二体",
+          "兵士十五種",
+          "カード106枚・初期編成五種",
+          "オフラインで遊べる"
+        ],
+        "shotCaptions": [
+          "第五夜：鐘楼の前で踏みとどまる軍勢",
+          "夜明けに石板へ火炎壺塔を建てる",
+          "門を長押しして敵の正体を確認",
+          "戦いがゆっくりになる中でスキルを狙う",
+          "第六夜：石肌の巨母が襲来"
+        ]
       },
       "ko": {
         "name": "Moorwatch",
         "genre": "로그라이크 타워 디펜스",
         "summary": "황야에 남은 마지막 종탑을 열두 밤 동안 지켜 내세요. 두 개의 깃발로 병사들을 지휘하고, 새벽에 방어를 준비한 뒤 준비가 되면 종을 울리세요.",
-        "purchase": "여섯째 밤의 우두머리를 포함한 첫 여섯 밤은 몇 번이든 무료로 즐길 수 있습니다. 한 번 구매하면 일곱째부터 열두째 밤과 최종 우두머리가 열립니다. 광고나 능력치 판매는 없습니다.",
-        "reset": "설정에서 진행 상황 초기화를 선택하면 게임 진행, 저장된 회차, 튜토리얼 기록이 지워집니다. 설정과 정식 버전 구매 상태는 유지됩니다. 진행 상황을 초기화해도 구매가 취소되지는 않습니다."
+        "purchase": "첫 여섯 밤은 돌가죽 거대 어미를 포함해 몇 번이든 무료입니다. 한 번의 구매(정식판)로 일곱 번째부터 열두 번째 밤과 밤의 왕이 열리며, 복원할 수 있습니다. 광고도 구독도 없고, 수치를 바꾸는 것은 판매하지 않습니다.",
+        "reset": "설정에서 진행 상황 초기화를 선택하면 게임 진행, 저장된 회차, 튜토리얼 기록이 지워집니다. 설정과 정식 버전 구매 상태는 유지됩니다. 진행 상황을 초기화해도 구매가 취소되지는 않습니다.",
+        "tagline": "짓고, 모으고, 종탑을 지켜라",
+        "intro": "얼어붙은 황야의 종탑을 열두 밤 동안 지켜 내세요. 오늘 밤 적이 어느 틈으로 올지 읽고, 종탑 둘레에 건물을 짓고, 두 지휘 깃발로 맞서세요.",
+        "features": [
+          {
+            "title": "새벽에 대비하기",
+            "text": "예보는 다섯 틈마다 몇 명의 적이 오는지 보여 주고, 문을 길게 누르면 누가 오는지 알 수 있습니다. 종탑 둘레의 석판에 화염 항아리 탑, 목책, 망루 등을 지으세요."
+          },
+          {
+            "title": "깃발 둘, 손가락 하나",
+            "text": "방패병, 창병, 경기병은 붉은 전열 깃발을, 궁수, 투척병, 치유병은 청록색 후열 깃발을 따릅니다. 전투 중에도 깃발을 끌어 적의 물결을 막고 보스의 붉은 원을 피하세요."
+          },
+          {
+            "title": "열두 밤, 두 보스",
+            "text": "여섯째 밤에는 돌가죽 거대 어미가 찾아옵니다. 정식판에서는 까마귀, 무덤 파는 자, 뼈 토템, 안개, 붉은 달, 그리고 열두 번째 밤의 밤의 왕이 기다립니다."
+          },
+          {
+            "title": "나만의 게임",
+            "text": "밤이 지나면 게임을 바꾸는 카드를 고르거나 상인과 거래하세요. 시작 편성 다섯 가지와 카드 106장. 이기든 지든 할수록 더 많이 열립니다."
+          }
+        ],
+        "facts": [
+          "열두 밤 · 보스 둘",
+          "병사 15종",
+          "카드 106장 · 시작 편성 5종",
+          "오프라인 플레이"
+        ],
+        "shotCaptions": [
+          "다섯째 밤: 종탑 앞을 지키는 군대",
+          "새벽에 석판 위에 화염 항아리 탑 건설",
+          "문을 길게 눌러 오는 적 확인",
+          "느려진 전투 속에서 기술 조준",
+          "여섯째 밤: 돌가죽 거대 어미의 습격"
+        ]
       },
       "pt-BR": {
         "name": "Moorwatch",
         "genre": "Defesa de torres roguelike",
         "summary": "Defenda a última torre do sino no charnecal por doze noites. Comande seus soldados com dois estandartes, prepare as defesas ao amanhecer e toque o sino quando estiver pronto.",
-        "purchase": "Jogue as noites 1–6, incluindo o chefe da sexta noite, de graça quantas vezes quiser. Uma compra libera as noites 7–12 e o chefe final. Sem anúncios ou bônus de poder pagos.",
-        "reset": "Nas configurações, você pode redefinir o progresso para apagar o avanço no jogo, a partida salva e o histórico do tutorial. As configurações e o estado da compra do jogo completo são mantidos. Redefinir o progresso não cancela a compra."
+        "purchase": "As noites 1–6, com a Matriarca de pedra, são grátis quantas vezes quiser. Uma compra, o jogo completo, libera as noites 7–12 e o Rei da Noite, e pode ser restaurada. Sem anúncios nem assinaturas; nada que mude um número é vendido.",
+        "reset": "Nas configurações, você pode redefinir o progresso para apagar o avanço no jogo, a partida salva e o histórico do tutorial. As configurações e o estado da compra do jogo completo são mantidos. Redefinir o progresso não cancela a compra.",
+        "tagline": "Construa, reúna e resista",
+        "intro": "Defenda a torre do sino de uma charneca gelada por doze noites. Veja por qual brecha a noite virá, construa ao redor da torre e arraste dois estandartes para enfrentá-la.",
+        "features": [
+          {
+            "title": "Planeje ao amanhecer",
+            "text": "A previsão mostra quantos inimigos virão por cada uma das cinco brechas; um toque longo em um portão mostra quem. Construa torres de fogo, paliçadas, uma torre de vigia e mais nas lajes."
+          },
+          {
+            "title": "Dois estandartes, um dedo",
+            "text": "Escudeiros, piqueiros e cavaleiros seguem a vanguarda vermelha; arqueiros, arremessadores e curandeiros, a retaguarda turquesa. Arraste qualquer um no meio da luta para conter uma onda ou fugir de um chefe."
+          },
+          {
+            "title": "Doze noites, dois chefes",
+            "text": "A Matriarca de pedra chega na sexta noite. No jogo completo: corvos, coveiros, totens de ossos, névoa, uma lua de sangue e o Rei da Noite na décima segunda noite."
+          },
+          {
+            "title": "Uma partida do seu jeito",
+            "text": "Depois de uma noite, escolha uma carta que muda a partida ou negocie com um mercador. Cinco formações iniciais e 106 cartas; cada partida libera mais."
+          }
+        ],
+        "facts": [
+          "12 noites · 2 chefes",
+          "15 tipos de soldado",
+          "106 cartas · 5 formações",
+          "Joga offline"
+        ],
+        "shotCaptions": [
+          "Noite 5: o exército resiste",
+          "Construa uma torre de fogo ao amanhecer",
+          "Toque longo no portão: quem vem aí",
+          "Mire uma habilidade em câmera lenta",
+          "Noite 6: chega a Matriarca de pedra"
+        ]
       },
       "ru": {
         "name": "Moorwatch",
         "genre": "Рогалик в жанре защиты башни",
         "summary": "Защитите последнюю колокольню в пустоши на протяжении двенадцати ночей. Командуйте солдатами с помощью двух знамён, стройте укрепления на рассвете и звоните в колокол, когда будете готовы.",
-        "purchase": "Играйте ночи 1–6, включая босса шестой ночи, бесплатно сколько угодно раз. Одна покупка открывает ночи 7–12 и финального босса. Без рекламы и платного усиления.",
-        "reset": "В настройках можно сбросить прогресс: будут удалены игровой прогресс, сохранённый забег и история обучения. Настройки и состояние покупки полной версии сохраняются. Сброс прогресса не отменяет покупку."
+        "purchase": "Ночи 1–6 вместе с Каменной праматерью можно играть бесплатно сколько угодно. Одна покупка, полная версия, открывает ночи 7–12 и Короля ночи и может быть восстановлена. Без рекламы и подписок; ничего, что меняет цифры, не продаётся.",
+        "reset": "В настройках можно сбросить прогресс: будут удалены игровой прогресс, сохранённый забег и история обучения. Настройки и состояние покупки полной версии сохраняются. Сброс прогресса не отменяет покупку.",
+        "tagline": "Стройте, ведите, держитесь",
+        "intro": "Удержите колокольню на холодной пустоши двенадцать ночей. Узнайте, через какую брешь придёт ночь, стройте у колокольни и ведите два знамени ей навстречу.",
+        "features": [
+          {
+            "title": "Планируйте на рассвете",
+            "text": "Прогноз показывает, сколько врагов пройдёт через каждую из пяти брешей, а долгое нажатие на ворота — кто именно. Стройте огненные горшки, частоколы, дозорную башню и другое на каменных плитах."
+          },
+          {
+            "title": "Два знамени, один палец",
+            "text": "Щитоносцы, пикинёры и всадники идут за красным авангардом; лучники, метатели и лекари — за бирюзовым арьергардом. Перетаскивайте знамя прямо в бою, чтобы встретить волну или уйти от удара босса."
+          },
+          {
+            "title": "Двенадцать ночей, два босса",
+            "text": "Каменная праматерь приходит на шестую ночь. В полной версии: вороны, могильщики, костяные тотемы, туман, кровавая луна и Король ночи на двенадцатую ночь."
+          },
+          {
+            "title": "Ваша собственная игра",
+            "text": "После ночи выберите карту, которая меняет игру, или поторгуйте с торговцем. Пять стартовых составов и 106 карт; каждая игра открывает новые."
+          }
+        ],
+        "facts": [
+          "12 ночей · 2 босса",
+          "15 видов бойцов",
+          "106 карт · 5 составов",
+          "Играйте офлайн"
+        ],
+        "shotCaptions": [
+          "Ночь 5: войско держится у колокольни",
+          "На рассвете ставим огненный горшок",
+          "Долгое нажатие на ворота: кто идёт",
+          "Прицел умения в замедленном бою",
+          "Ночь 6: приходит Каменная праматерь"
+        ]
       },
       "zh-Hans": {
         "name": "守夜",
         "genre": "肉鸽塔防",
         "summary": "守住荒原上最后一座钟楼，熬过十二夜。用两面令旗调动士兵，在黎明招兵筑防，准备好后敲响夜钟。",
-        "purchase": "前六夜连同首领石肤母巨怪免费畅玩，想打几局都可以。一次购买解锁第七至十二夜与长夜之王。没有广告，不卖数值。",
-        "reset": "在“设置 → 重置进度”中，可以清除游戏进度、保存的一局和引导记录；设置与完整版购买状态会保留。重置进度不会取消购买。"
+        "purchase": "前六夜连同石肤母巨怪免费畅玩，想打几局都可以。一次购买（完整版）解锁第七至十二夜与长夜之王，可恢复购买。没有广告，没有订阅，不卖任何改变数值的东西。",
+        "reset": "在“设置 → 重置进度”中，可以清除游戏进度、保存的一局和引导记录；设置与完整版购买状态会保留。重置进度不会取消购买。",
+        "tagline": "筑防、调旗、死守钟楼",
+        "intro": "在寒冷的荒原上守住钟楼，撑过十二夜。看清今夜敌人从哪道缺口来，在钟楼四周筑防，再拖动两面令旗迎击。",
+        "features": [
+          {
+            "title": "黎明布防",
+            "text": "预报标出五道缺口各会来多少敌人，长按城门还能看清来的是谁。在钟楼四周的石板上建造火罐塔、木栅壁垒、瞭望台等建筑。"
+          },
+          {
+            "title": "两面令旗，一根手指",
+            "text": "盾卫、枪卫、轻骑跟着红色的前阵令旗；弓手、投掷手和医士跟着青色的后阵令旗。战斗中随时拖动令旗，截住一波敌人，或躲开首领的红圈。"
+          },
+          {
+            "title": "十二夜，两位首领",
+            "text": "第六夜，石肤母巨怪登场。完整版中还有鸦群、掘墓者、骨标、浓雾、血月，以及第十二夜的长夜之王。"
+          },
+          {
+            "title": "每一局都不同",
+            "text": "每过一夜，选一张改变本局的卡牌，或和路过的商人做买卖。五套起手配置、106 张卡牌；无论输赢，每一局都会解锁更多。"
+          }
+        ],
+        "facts": [
+          "十二夜 · 两位首领",
+          "十五种士兵",
+          "106 张卡牌 · 五套起手",
+          "可离线游玩"
+        ],
+        "shotCaptions": [
+          "第五夜：大军在钟楼前死守",
+          "黎明时在石板上建火罐塔",
+          "长按城门，看清来的是谁",
+          "战斗放慢，瞄准技能",
+          "第六夜：石肤母巨怪来袭"
+        ]
       },
       "zh-Hant": {
         "name": "守夜",
         "genre": "肉鴿塔防",
         "summary": "守住荒原上最後一座鐘樓，熬過十二夜。用兩面令旗調動士兵，在黎明招兵築防，準備好後敲響夜鐘。",
-        "purchase": "前六夜連同首領石膚母巨怪免費暢玩，想打幾局都可以。一次購買解鎖第七至十二夜與長夜之王。沒有廣告，不販售數值加成。",
-        "reset": "在「設定 → 重置進度」中，可以清除遊戲進度、儲存的一局和引導記錄；設定與完整版購買狀態會保留。重置進度不會取消購買。"
+        "purchase": "前六夜連同石膚母巨怪免費暢玩，想打幾局都可以。一次購買（完整版）解鎖第七至十二夜與長夜之王，可恢復購買。沒有廣告，沒有訂閱，不賣任何改變數值的東西。",
+        "reset": "在「設定 → 重置進度」中，可以清除遊戲進度、儲存的一局和引導記錄；設定與完整版購買狀態會保留。重置進度不會取消購買。",
+        "tagline": "築防、調旗、死守鐘樓",
+        "intro": "在寒冷的荒原上守住鐘樓，撐過十二夜。看清今夜敵人從哪道缺口來，在鐘樓四周築防，再拖動兩面令旗迎擊。",
+        "features": [
+          {
+            "title": "黎明布防",
+            "text": "預報標出五道缺口各會來多少敵人，長按城門還能看清來的是誰。在鐘樓四周的石板上建造火罐塔、木柵壁壘、瞭望台等建築。"
+          },
+          {
+            "title": "兩面令旗，一根手指",
+            "text": "盾衛、槍衛、輕騎跟著紅色的前陣令旗；弓手、投擲手和醫士跟著青色的後陣令旗。戰鬥中隨時拖動令旗，截住一波敵人，或躲開首領的紅圈。"
+          },
+          {
+            "title": "十二夜，兩位首領",
+            "text": "第六夜，石膚母巨怪登場。完整版中還有鴉群、掘墓者、骨標、濃霧、血月，以及第十二夜的長夜之王。"
+          },
+          {
+            "title": "每一局都不同",
+            "text": "每過一夜，選一張改變本局的卡牌，或和路過的商人做買賣。五套起手配置、106 張卡牌；無論輸贏，每一局都會解鎖更多。"
+          }
+        ],
+        "facts": [
+          "十二夜 · 兩位首領",
+          "十五種士兵",
+          "106 張卡牌 · 五套起手",
+          "可離線遊玩"
+        ],
+        "shotCaptions": [
+          "第五夜：大軍在鐘樓前死守",
+          "黎明時在石板上建火罐塔",
+          "長按城門，看清來的是誰",
+          "戰鬥放慢，瞄準技能",
+          "第六夜：石膚母巨怪來襲"
+        ]
       }
-    }
+    },
+    "store": null,
+    "bg": "#10151a",
+    "version": "20261203",
+    "shots": [
+      {
+        "file": "1.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "2.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "3.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "4.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "5.webp",
+        "w": 720,
+        "h": 1565
+      }
+    ]
   }
 }
